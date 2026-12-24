@@ -1,6 +1,7 @@
 import json
+import sys
+
 import faiss
-import numpy as np
 from sentence_transformers import SentenceTransformer
 
 # Load FAISS index
@@ -32,8 +33,7 @@ def search(query, top_k=3):
     return results
 
 
-# -------- TEST QUERY --------
-query = "UPSC தேர்வு என்றால் என்ன?"
+query = " ".join(sys.argv[1:]) or "UPSC தேர்வு என்றால் என்ன?"
 results = search(query)
 
 print("\nQuery:", query)

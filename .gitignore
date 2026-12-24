@@ -1,0 +1,8 @@
+tamil_cleaned.txt
+tamil_chunks_lookup.json
+tamil_faiss.index
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/

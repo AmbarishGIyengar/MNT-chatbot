@@ -1,0 +1,9 @@
+# OCR and PDF processing
+pytesseract
+pdf2image
+Pillow
+
+# Embeddings and vector search
+sentence-transformers
+faiss-cpu
+numpy
